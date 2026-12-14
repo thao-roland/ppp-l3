@@ -15,4 +15,4 @@ Le site avance petit à petit. J'ajoute et je modifie les cartes au fur et à me
 
 Les noms, la date, le lieu et l'illustration de cette version publique sont **fictifs** ou modifiés, pour protéger la vie privée du client.
 
-> **Statut : en cours.**
+> **Statut : terminé.**
